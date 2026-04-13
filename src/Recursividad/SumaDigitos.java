@@ -1,0 +1,8 @@
+package Recursividad;
+
+public class SumaDigitos {
+    public int sumaDigitos(int n) {
+        if (n == 0) return 0;
+        return (n % 10) + sumaDigitos(n / 10);
+    }
+}
